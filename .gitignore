@@ -1,0 +1,17 @@
+# Ignore Frontend dependencies
+node_modules/
+front-end/node_modules/
+dist/
+.env
+backend/.env
+
+# Ignore Backend dependencies
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+backend/venv/
+
+# Ignore OS files
+.DS_Store
